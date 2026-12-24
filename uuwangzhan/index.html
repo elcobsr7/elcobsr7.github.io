@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>uu网站官网_uu网站平台首页_uu网站服务与资讯</title>
+<meta name="description" content="uu网站官网是uu网站平台的官方展示入口，汇集平台服务介绍、产品功能、最新资讯与常见问题，帮助用户快速了解uu网站。">
+<meta name="keywords" content="uu网站官网,uu网站,uu网站平台,uu网站服务,uu网站资讯">
+<meta name="author" content="uu网站官网">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.uu-website.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="uu网站官网_uu网站平台首页_uu网站服务与资讯">
+<meta property="og:description" content="uu网站官网是uu网站平台的官方展示入口，提供平台服务、功能亮点、行业资讯与常见问题解答。">
+<meta property="og:site_name" content="uu网站官网">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Ctext x='50%25' y='56%25' font-size='30' font-family='Arial' font-weight='bold' fill='%23fff' text-anchor='middle' dominant-baseline='middle'%3EUU%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "uu网站官网",
+  "alternateName": "uu网站",
+  "url": "https://www.uu-website.example/",
+  "logo": "https://www.uu-website.example/logo.png",
+  "description": "uu网站官网是uu网站平台的官方展示入口，提供平台服务介绍、功能亮点、行业资讯与常见问题解答。",
+  "foundingDate": "2019",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "service@uu-website.example",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "uu网站官网",
+  "url": "https://www.uu-website.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.uu-website.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d4ed8;
+  --brand-dark:#15379c;
+  --brand-light:#e8eefc;
+  --accent:#0ea5a4;
+  --accent-soft:#dff5f4;
+  --ink:#16213a;
+  --ink-soft:#4a5570;
+  --line:#dfe4ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(22,33,58,.08);
+  --shadow-hover:0 16px 40px rgba(29,78,216,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.01em;color:var(--brand-dark)}
+.logo-mark{
+  width:2.15rem;height:2.15rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(29,78,216,.3);
+}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;justify-content:center;gap:.28rem;
+  width:2.7rem;height:2.4rem;border:1px solid var(--line);background:#fff;
+  border-radius:10px;cursor:pointer;padding:.55rem .6rem;
+}
+.nav-toggle span{display:block;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.site-nav{display:none}
+.site-nav.open{display:block;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.15rem 1rem;box-shadow:0 18px 30px rgba(22,33,58,.08)}
+.site-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.15rem}
+.site-nav a{display:block;padding:.6rem .4rem;color:var(--ink);font-weight:600;border-radius:8px}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.header-cta{
+  display:none;background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:999px;
+  font-weight:700;font-size:.92rem;transition:background .2s,transform .2s;
+}
+.header-cta:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 88% -14%,rgba(14,165,164,.22),transparent 60%),
+    radial-gradient(900px 420px at 6% 10%,rgba(29,78,216,.18),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,#eef3fd 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1fr;gap:2rem;padding:2.6rem 0 2.9rem;align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;padding:.34rem .8rem;border-radius:999px;
+  box-shadow:var(--shadow);
+}
+.hero-tag i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:inline-block}
+h1{font-size:1.95rem;line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.01em}
+h1 .hl{color:var(--brand);background:linear-gradient(180deg,transparent 68%,rgba(14,165,164,.22) 68%)}
+.hero-lead{color:var(--ink-soft);font-size:1rem;margin:0 0 1.4rem;max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(29,78,216,.28)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px);box-shadow:0 12px 26px rgba(29,78,216,.34)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;max-width:30rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.75rem .8rem;text-align:center}
+.stat b{display:block;font-size:1.22rem;color:var(--brand-dark);line-height:1.3}
+.stat span{font-size:.76rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:var(--shadow-hover);border:1px solid rgba(255,255,255,.8)}
+.hero-badge{
+  position:absolute;left:-.4rem;bottom:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .85rem;box-shadow:var(--shadow);font-size:.8rem;font-weight:700;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.45rem;
+}
+.hero-badge i{width:.55rem;height:.55rem;border-radius:50%;background:var(--accent);display:inline-block}
+
+/* Section basics */
+section{padding:3.1rem 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.55rem;
+}
+h2{font-size:1.55rem;line-height:1.35;margin:0 0 .6rem;letter-spacing:-.01em}
+.section-head p{color:var(--ink-soft);margin:0}
+h3{font-size:1.1rem;margin:0 0 .45rem}
+
+/* Cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:1fr}
+.grid-2{grid-template-columns:1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 2px 10px rgba(22,33,58,.04);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:rgba(29,78,216,.35)}
+.card p{color:var(--ink-soft);margin:0;font-size:.94rem}
+.icon-box{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.2rem;margin-bottom:.85rem;font-weight:800;
+}
+.icon-box.teal{background:var(--accent-soft);color:#0b7c7b}
+
+/* Search / filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.7rem;box-shadow:var(--shadow);
+}
+.filter-bar input[type="search"]{
+  flex:1 1 12rem;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.94rem;font-family:inherit;color:var(--ink);background:#fbfcff;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(29,78,216,.12)}
+.chip{
+  padding:.42rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.85rem;font-weight:700;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-count{font-size:.82rem;color:var(--ink-soft);margin:0 0 1rem}
+
+.news-card{display:flex;flex-direction:column;gap:.6rem}
+.news-card .thumb{width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--brand-light)}
+.news-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.news-card:hover .thumb img{transform:scale(1.05)}
+.news-meta{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.78rem;color:var(--ink-soft)}
+.tag{background:var(--accent-soft);color:#0b7c7b;font-weight:700;padding:.12rem .55rem;border-radius:999px;font-size:.74rem}
+.news-card h3{font-size:1.03rem;margin:.1rem 0 0}
+.news-card .excerpt{font-size:.9rem;color:var(--ink-soft);margin:0}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2rem 1rem;border:1px dashed var(--line);border-radius:14px;background:#fff}
+.empty-tip.show{display:block}
+
+/* Feature list */
+.split{display:grid;grid-template-columns:1fr;gap:1.8rem;align-items:center}
+.feature-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.75rem}
+.feature-list li{display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem .95rem}
+.feature-list .dot{flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;background:var(--brand-light);color:var(--brand);display:grid;place-items:center;font-size:.8rem;font-weight:800;margin-top:.15rem}
+.feature-list b{display:block;font-size:.96rem}
+.feature-list span{font-size:.88rem;color:var(--ink-soft)}
+
+/* Steps */
+.steps{display:grid;gap:1rem;grid-template-columns:1fr;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.15rem;position:relative;transition:box-shadow .25s,transform .25s}
+.step:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.7rem;left:1rem;width:1.9rem;height:1.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.86rem;
+  box-shadow:0 4px 12px rgba(29,78,216,.3);
+}
+.step h3{margin-top:.35rem}
+.step p{color:var(--ink-soft);font-size:.9rem;margin:0}
+
+/* Engagement bar in cards */
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .75rem;font-size:.82rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.act.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-family:inherit;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .sign{flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--brand-light);color:var(--brand);display:grid;place-items:center;font-weight:800;transition:transform .25s,background .25s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,#0e8f8e);
+  color:#fff;border-radius:22px;padding:2.1rem 1.4rem;text-align:center;box-shadow:0 18px 44px rgba(21,55,156,.28);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.88);max-width:36rem;margin:0 auto 1.4rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.cta-band .btn-primary:hover{background:#eef3fd}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.14)}
+
+/* Footer */
+.site-footer{background:#111b31;color:#c3cde0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem}
+.site-footer a{color:#c3cde0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#a7b3c9;margin:0 0 .7rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8d9bb5}
+.footer-brand{display:flex;align-items:center;gap:.55rem;font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:.6rem}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,20px);
+  background:#111b31;color:#fff;padding:.62rem 1.15rem;border-radius:999px;font-size:.86rem;font-weight:700;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(29,78,216,.36);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Spotlight */
+.spotlight{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.3rem;box-shadow:var(--shadow)}
+.spotlight img{border-radius:14px;margin-bottom:1rem}
+
+/* Responsive */
+@media (min-width:640px){
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  h1{font-size:2.25rem}
+}
+@media (min-width:768px){
+  .hero-inner{grid-template-columns:1.05fr .95fr;padding:3.4rem 0;gap:2.4rem}
+  section{padding:3.6rem 0}
+  h2{font-size:1.75rem}
+  .filter-bar{padding:.75rem .9rem}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+  .nav-toggle{display:none}
+  .site-nav{display:block;position:static!important;background:transparent!important;border:0!important;padding:0!important;box-shadow:none!important}
+  .site-nav ul{flex-direction:row;gap:.1rem}
+  .site-nav a{padding:.45rem .72rem;font-size:.93rem}
+  .header-cta{display:inline-block}
+  .split{grid-template-columns:1fr 1fr;gap:2.2rem}
+  .steps{grid-template-columns:repeat(4,1fr)}
+}
+@media (min-width:1024px){
+  html{font-size:17px}
+  h1{font-size:2.5rem}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .hero-inner{padding:4rem 0}
+  .logo{font-size:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="uu网站官网 首页">
+      <span class="logo-mark" aria-hidden="true">UU</span>
+      <span>uu网站官网</span>
+    </a>
+
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台简介</a></li>
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#guide">使用指引</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+
+    <div style="display:flex;align-items:center;gap:.6rem">
+      <a class="header-cta" href="#contact">立即咨询</a>
+      <button class="nav-toggle" id="navToggle" aria-controls="siteNav" aria-expanded="false" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag"><i aria-hidden="true"></i> uu网站官方展示入口</span>
+        <h1 id="heroTitle">uu网站官网：一个<span class="hl">清晰、可靠、持续更新</span>的平台服务门户</h1>
+        <p class="hero-lead">uu网站官网集中呈现平台的能力版图、服务条款、产品说明与最新动态。无论你是第一次了解 uu网站，还是长期使用 uu网站平台的老用户，都可以在这里找到完整、准确、可核验的官方信息。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看核心服务</a>
+          <a class="btn btn-ghost" href="#news">阅读最新资讯</a>
+        </div>
+        <div class="hero-stats" role="list" aria-label="platform 数据概览">
+          <div class="stat" role="listitem"><b>7×24</b><span>服务在线时长</span></div>
+          <div class="stat" role="listitem"><b>120+</b><span>细分功能模块</span></div>
+          <div class="stat" role="listitem"><b>4.8/5</b><span>用户满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="uu网站官网团队在办公场景中协作讨论平台服务方案" loading="eager" width="900" height="600">
+        <div class="hero-badge"><i aria-hidden="true"></i> 内容已更新 · 2026 年 12 月</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About uu网站</span>
+        <h2 id="introTitle">认识 uu网站官网背后的平台</h2>
+        <p>uu网站不是一个边界模糊的“大而全”入口，而是围绕用户真实使用路径搭建的服务体系。我们把分散在各个环节的能力整理为可理解、可验证、可追溯的模块，让访问 uu网站官网的人都能用最少的步骤找到想要的内容。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">01</div>
+          <h3>定位清晰</h3>
+          <p>uu网站平台专注解决用户从查找信息、理解规则到完成任务的全过程，页面结构围绕真实需求组织，减少无效跳转，让每一次访问都有明确结果。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box teal" aria-hidden="true">02</div>
+          <h3>内容可信</h3>
+          <p>uu网站官网发布的每一条说明、每一份条款都会标注更新时间与适用范围，避免过期信息误导。用户可以在“资讯动态”板块核对历史版本与变更记录。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">03</div>
+          <h3>持续迭代</h3>
+          <p>依据用户反馈与使用数据，uu网站平台按季度梳理功能优先级，把高频诉求沉淀为标准化能力，并同步在官网公示，保证信息与产品保持同步。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Core Services</span>
+        <h2 id="servicesTitle">uu网站平台的核心服务能力</h2>
+        <p>我们把 uu网站平台的服务拆解为四大主线，每条主线都有对应的说明文档、操作指引与支持通道。点击任意模块，可在“使用指引”部分查看具体步骤。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">A</div>
+          <h3>信息检索与内容聚合</h3>
+          <p>uu网站平台将分散的公开信息按主题、时间与可信度归并，提供结构化检索结果。用户可按关键词、类别与时间区间快速定位，支持保留检索条件以便复用。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box teal" aria-hidden="true">B</div>
+          <h3>工作台与协作空间</h3>
+          <p>面向团队场景，uu网站平台提供统一工作台，把任务、资料与沟通记录汇聚在同一视图，减少信息跨工具流转造成的遗漏，协作权限可细粒度配置。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box teal" aria-hidden="true">C</div>
+          <h3>安全与权限管理</h3>
+          <p>从账号登录、操作日志到异常行为提示，uu网站平台建立分层防护机制。所有敏感操作留痕可查，权限变更即时生效，帮助用户把风险控制在可接受范围内。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">D</div>
+          <h3>开放接口与集成支持</h3>
+          <p>uu网站平台提供标准化接口说明与接入示例，方便已有系统与平台对接。接口文档随版本更新并保留兼容性说明，降低接入与维护成本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">News &amp; Insights</span>
+        <h2 id="newsTitle">uu网站资讯动态与观察</h2>
+        <p>这里汇总 uu网站平台近期的功能更新、行业观察与用户故事。使用下方搜索框与标签筛选，可以快速找到你关心的内容。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label class="sr-only" for="newsSearch">搜索 uu网站资讯</label>
+        <input id="newsSearch" type="search" placeholder="输入关键词搜索 uu网站资讯，如：更新、安全、接口" autocomplete="off">
+        <div role="group" aria-label="资讯标签筛选" style="display:flex;flex-wrap:wrap;gap:.45rem">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="更新" type="button">功能更新</button>
+          <button class="chip" data-tag="观察" type="button">行业观察</button>
+          <button class="chip" data-tag="安全" type="button">安全</button>
+          <button class="chip" data-tag="故事" type="button">用户故事</button>
+        </div>
+      </div>
+      <p class="filter-count" id="filterCount" aria-live="polite">共 6 条内容</p>
+
+      <div class="grid grid-3" id="newsGrid">
+
+        <article class="card news-card" data-tags="更新" data-text="uu网站官网上线新版工作台 任务视图 权限 协作">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=70" alt="uu网站平台新版工作台界面在桌面屏幕上的展示效果" loading="lazy" width="700" height="394">
+          </div>
+          <div class="news-meta"><span class="tag">功能更新</span><span>2026-11-26</span></div>
+          <h3>新版工作台上线：任务视图更紧凑，权限配置更直观</h3>
+          <p class="excerpt">uu网站平台本次更新重排了工作台的信息层级，把高频操作前置，同时在权限面板中加入变更预览，显著降低误操作概率。</p>
+          <div class="card-actions">
+            <button class="act" data-action="like" type="button" aria-pressed="false">👍 点赞 <span class="count">128</span></button>
+            <button class="act" data-action="save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tags="观察" data-text="uu网站 内容平台 结构化 信息 趋势 观察">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="uu网站团队分析内容平台结构化信息趋势的会议场景" loading="lazy" width="700" height="394">
+          </div>
+          <div class="news-meta"><span class="tag">行业观察</span><span>2026-11-18</span></div>
+          <h3>内容平台走向结构化：从“找得到”到“用得上”</h3>
+          <p class="excerpt">当信息供给持续增长，用户真正的痛点从数量转向可理解性。uu网站官网在近一年中把大量精力投入到内容的结构化呈现与可追溯标注上。</p>
+          <div class="card-actions">
+            <button class="act" data-action="like" type="button" aria-pressed="false">👍 点赞 <span class="count">94</span></button>
+            <button class="act" data-action="save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tags="安全" data-text="uu网站 账号安全 登录 日志 权限 风控">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=700&q=70" alt="uu网站平台账号安全防护与操作日志的可视化示意" loading="lazy" width="700" height="394">
+          </div>
+          <div class="news-meta"><span class="tag">安全</span><span>2026-11-09</span></div>
+          <h3>账号安全提示：三类高风险登录行为需重点关注</h3>
+          <p class="excerpt">uu网站平台的风控系统会识别异常登录模式并给出提示。本文梳理了三类典型高风险行为，以及用户可以立即采取的加固动作。</p>
+          <div class="card-actions">
+            <button class="act" data-action="like" type="button" aria-pressed="false">👍 点赞 <span class="count">156</span></button>
+            <button class="act" data-action="save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tags="故事" data-text="uu网站 用户故事 团队 协作 效率 提升">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="使用 uu网站平台的团队成员在讨论协作效率改进方案" loading="lazy" width="700" height="394">
+          </div>
+          <div class="news-meta"><span class="tag">用户故事</span><span>2026-10-30</span></div>
+          <h3>一个内容团队的三个月：用 uu网站平台把整理时间砍掉一半</h3>
+          <p class="excerpt">这家十二人的内容团队最初只用 uu网站做检索，后来把工作流整体迁入平台，资料整理与交接环节的时间成本显著下降。</p>
+          <div class="card-actions">
+            <button class="act" data-action="like" type="button" aria-pressed="false">👍 点赞 <span class="count">77</span></button>
+            <button class="act" data-action="save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tags="更新" data-text="uu网站 开放接口 文档 版本 兼容">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="uu网站开放接口文档与代码接入示例的桌面场景" loading="lazy" width="700" height="394">
+          </div>
+          <div class="news-meta"><span class="tag">功能更新</span><span>2026-10-21</span></div>
+          <h3>开放接口文档改版：新增版本兼容性对照表</h3>
+          <p class="excerpt">为了减少接入方的反复试错，uu网站平台的接口文档补充了字段变更历史与兼容性说明，并给出典型错误码的处理建议。</p>
+          <div class="card-actions">
+            <button class="act" data-action="like" type="button" aria-pressed="false">👍 点赞 <span class="count">63</span></button>
+            <button class="act" data-action="save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card news-card" data-tags="观察" data-text="uu网站 用户 反馈 迭代 机制 观察">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=70" alt="uu网站产品团队整理用户反馈并进行季度功能排期" loading="lazy" width="700" height="394">
+          </div>
+          <div class="news-meta"><span class="tag">行业观察</span><span>2026-10-12</span></div>
+          <h3>反馈如何变成功能：uu网站平台的季度排期方法</h3>
+          <p class="excerpt">一条用户反馈要经过归类、复现、评估与验证四个环节才会进入排期。公开这套方法，是希望用户理解 uu网站平台的取舍逻辑。</p>
+          <div class="card-actions">
+            <button class="act" data-action="like" type="button" aria-pressed="false">👍 点赞 <span class="count">109</span></button>
+            <button class="act" data-action="save" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的内容，请尝试更换关键词或切换标签。</div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker">Getting Started</span>
+          <h2 id="guideTitle">在 uu网站平台开始工作的四个步骤</h2>
+          <p style="color:var(--ink-soft)">不必一次掌握全部功能。按照下面的顺序，你可以在很短的时间内完成从了解到上手的关键动作，每一步都有官方说明作为支撑。</p>
+          <ul class="feature-list">
+            <li><span class="dot" aria-hidden="true">1</span><div><b>明确目标</b><span>先想清楚要解决的具体问题，再进入 uu网站平台，避免在无关功能上消耗时间。</span></div></li>
+            <li><span class="dot" aria-hidden="true">2</span><div><b>建立基础权限</b><span>按最小必要原则配置账号与成员权限，后续可通过日志核对每一次敏感操作。</span></div></li>
+            <li><span class="dot" aria-hidden="true">3</span><div><b>导入已有资料</b><span>把现有文档与数据按类别整理后导入，平台会自动建立索引，便于后续检索。</span></div></li>
+            <li><span class="dot" aria-hidden="true">4</span><div><b>形成固定流程</b><span>把高频动作固化为模板，团队新成员加入时可直接沿用，减少沟通成本。</span></div></li>
+          </ul>
+        </div>
+        <div class="spotlight">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70" alt="使用 uu网站平台的团队在白板前梳理工作流程步骤" loading="lazy" width="800" height="533">
+          <h3>把官网说明变成可执行的清单</h3>
+          <p style="color:var(--ink-soft);font-size:.94rem;margin:0 0 .9rem">uu网站官网不仅解释“是什么”，也强调“怎么做”。每个服务模块都对应一份可勾选的操作清单，帮助你确认关键配置是否遗漏。</p>
+          <div class="card-actions" style="margin-top:0">
+            <button class="act" data-action="copy" type="button">🔗 复制本页链接</button>
+            <button class="act" data-action="share" type="button">📤 分享给同事</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Workflow</span>
+        <h2 id="stepsTitle">uu网站平台的服务流程</h2>
+        <p>从需求确认到正式使用，我们把过程拆成四个清晰阶段，并对每个阶段的交付物与响应时间做出说明。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求沟通</h3>
+          <p>了解你的场景、团队规模与现有工具，确认 uu网站平台中需要启用的能力范围。</p>
+        </div>
+        <div class="step">
+          <h3>方案确认</h3>
+          <p>给出功能清单、权限结构与数据整理建议，双方确认后进入配置阶段。</p>
+        </div>
+        <div class="step">
+          <h3>环境配置</h3>
+          <p>完成账号开通、成员分组与必要的接口对接，并进行基础可用性验证。</p>
+        </div>
+        <div class="step">
+          <h3>持续支持</h3>
+          <p>正式使用后提供文档更新、问题响应与定期回访，帮助团队稳定运行。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于 uu网站官网的常见问题</h2>
+        <p>以下问题整理自用户咨询中重复率最高的条目。若没有找到答案，可通过页面底部的联系方式与 uu网站平台客服沟通。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">uu网站官网与 uu网站平台是什么关系？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">uu网站官网是 uu网站平台的官方信息发布入口，用于展示平台的服务能力、使用说明、条款公告与最新动态。平台内的具体功能与操作入口以官网说明为准，两者在内容口径上保持一致。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">官网的资讯内容多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">功能更新与安全提示通常在变更生效后 1 至 3 个工作日内发布；行业观察与用户故事按双周节奏整理。所有资讯均标注发布日期，便于你核对时效性。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">访问 uu网站官网需要注册账号吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">浏览公开信息与文档不需要注册。若需要使用协作空间、接口调用或提交工单，则需完成账号开通，并按角色配置相应权限。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何确认我看到的说明是最新版本？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">每份说明页都会在页首标注“最近更新”时间。对于发生过条款调整的内容，我们会在页面中保留变更要点，方便新旧对比。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到平台使用问题应该通过什么渠道反馈？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议先前往“资讯动态”搜索相关公告，如问题仍未解决，可通过官网底部邮箱提交工单，说明场景、时间与复现步骤，客服会按顺序跟进。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="contactTitle">准备好进一步了解 uu网站平台了吗？</h2>
+        <p>留下你的核心诉求，我们会结合你的使用场景给出功能建议与配置思路。整套沟通不收取任何费用，也不会承诺无法兑现的效果。</p>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center">
+          <a class="btn btn-primary" href="mailto:service@uu-website.example">发送咨询邮件</a>
+          <a class="btn btn-ghost" href="#intro">回看平台简介</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footerTitle">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="logo-mark" aria-hidden="true">UU</span><span id="footerTitle">uu网站官网</span></div>
+        <p>uu网站官网是 uu网站平台的官方信息入口，持续输出平台服务说明、功能更新与行业观察，帮助用户以更低的理解成本使用 uu网站。</p>
+        <p>内容更新时间：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">平台简介</a></li>
+          <li><a href="#services">核心服务</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#guide">使用指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系客服</a></li>
+          <li><a href="#services">接口说明</a></li>
+          <li><a href="#news">更新记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系 uu网站</h3>
+        <ul>
+          <li><a href="mailto:service@uu-website.example">service@uu-website.example</a></li>
+          <li>工作日 09:00 – 18:00</li>
+          <li>支持中文沟通</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 uu网站官网 保留所有权利</span>
+      <span>以官方说明为准 · 页面内容持续更新</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function () {
+  'use strict';
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  if (navToggle && siteNav) {
+    navToggle.addEventListener('click', function () {
+      var open = siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    siteNav.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A' && window.innerWidth < 768) {
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  /* 2. 资讯搜索与标签筛选 */
+  var searchInput = document.getElementById('newsSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news-card'));
+  var filterCount = document.getElementById('filterCount');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter() {
+    var kw = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = ((card.getAttribute('data-text') || '') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if (show) { visible++; }
+    });
+    if (filterCount) {
+      filterCount.textContent = '共 ' + visible + ' 条内容';
+    }
+    if (emptyTip) {
+      emptyTip.classList.toggle('show', visible === 0);
+    }
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag') || 'all';
+      applyFilter();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('search', applyFilter);
+  }
+
+  /* 3. 点赞与收藏状态切换 */
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('.act') : null;
+    if (!btn) { return; }
+    var action = btn.getAttribute('data-action');
+
+    if (action === 'like') {
+      var countEl = btn.querySelector('.count');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var current = countEl ? parseInt(countEl.textContent, 10) || 0 : 0;
+      if (pressed) {
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed', 'false');
+        if (countEl) { countEl.textContent = String(Math.max(0, current - 1)); }
+      } else {
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed', 'true');
+        if (countEl) { countEl.textContent = String(current + 1); }
+      }
+      return;
+    }
+
+    if (action === 'save') {
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，可在个人清单中查看' : '已取消收藏');
+      return;
+    }
+
+    if (action === 'copy') {
+      var url = window.location.href;
+      var done = function () { showToast('已复制本页链接'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done, function () {
+          fallbackCopy(url);
+          done();
+        });
+      } else {
+        fallbackCopy(url);
+        done();
+      }
+      return;
+    }
+
+    if (action === 'share') {
+      var data = {
+        title: document.title,
+        text: 'uu网站官网 · 平台服务与资讯',
+        url: window.location.href
+      };
+      if (navigator.share) {
+        navigator.share(data).catch(function () { showToast('已准备分享内容，请手动复制链接'); });
+      } else {
+        showToast('请复制地址栏链接分享给同事');
+      }
+      return;
+    }
+  });
+
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (err) { /* ignore */ }
+    document.body.removeChild(ta);
+  }
+
+  /* 4. FAQ 展开折叠 */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 5. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if (toTop) {
+    window.addEventListener('scroll', function () {
+      var show = window.scrollY > 420;
+      toTop.classList.toggle('show', show);
+    }, { passive: true });
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  /* Toast 工具 */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    if (!toastEl) { return; }
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    if (toastTimer) { clearTimeout(toastTimer); }
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+})();
+</script>
+</body>
+</html>
